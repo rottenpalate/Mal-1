@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0",
-  "name": "Pocket Pets",
-  "identifier": "pocket_pets",
-  "author": "ouroborost",
-  "github": "https://github.com/ouroborost/lumi-pocket-pets",
-  "homepage": "https://github.com/ouroborost/lumi-pocket-pets",
-  "description": "Chibi husky and golden pets that roam your whole screen, chat in speech bubbles, and love being dragged and petted. Import your own GIF or ZIP pets.",
+  "version": "1.0.0",
+  "name": "HelloPet Companions",
+  "identifier": "hellopet_companions",
+  "author": "HelloPet",
+  "github": "https://github.com/YOUR_USERNAME/lumiverse-hellopet",
+  "homepage": "https://github.com/YOUR_USERNAME/lumiverse-hellopet",
+  "description": "Cute roaming chibi pets (Husky, Golden Retriever, plus custom GIF/ZIP animation imports) with swipe-to-pet gestures, sheer/transparent edge docks, and reactive chat quips.",
   "permissions": [],
   "entry_frontend": "dist/frontend.js"
 }

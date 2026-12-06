@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "HelloPet Companions",
   "identifier": "hellopet_companions",
   "author": "HelloPet",
   "github": "https://github.com/YOUR_USERNAME/lumiverse-hellopet",
   "homepage": "https://github.com/YOUR_USERNAME/lumiverse-hellopet",
-  "description": "Cute roaming chibi pets (Husky, Golden Retriever, plus custom GIF/ZIP animation imports) with swipe-to-pet gestures, sheer/transparent edge docks, and reactive chat quips.",
+  "description": "Smooth 11-state chibi screen pets for Lumiverse with White Doberman template, IndexedDB hi-res ZIP master pack support, sheer/transparent edge docks, swipe-to-pet, Zoomies, and reactive chat quips.",
   "permissions": [],
   "entry_frontend": "dist/frontend.js"
 }

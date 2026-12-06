@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "name": "Pocket Pets",
+  "identifier": "pocket_pets",
+  "author": "ouroborost",
+  "github": "https://github.com/ouroborost/lumi-pocket-pets",
+  "homepage": "https://github.com/ouroborost/lumi-pocket-pets",
+  "description": "Chibi husky and golden pets that roam your whole screen, chat in speech bubbles, and love being dragged and petted. Import your own GIF or ZIP pets.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js"
+}
